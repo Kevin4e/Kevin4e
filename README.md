@@ -8,10 +8,10 @@ I develop projects based on ideas aimed at building skills, some of these involv
 
 ### Languages proficiency levels
 
-- Italian :it:: Native
-- English :gb:: C1
-- Macedonian :mk:: Heritage (~A2/B1 production, native listening)
-- Arabic :sy:: A1
+- Italian 🇮🇹: Native
+- English 🇬🇧: C1
+- Macedonian 🇲🇰: Heritage (~A2/B1 production, native listening)
+- Arabic 🇸🇾: A1
 
 ### Links
 
