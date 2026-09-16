@@ -2,7 +2,7 @@
 
 ### Introduction
 
-Name is Kevin, I'm a 17-year-old lad living in Italy.
+Name is Kevin, I'm a 18-year-old lad living in Italy.
 
 I develop projects based on ideas aimed at building skills, some of these involve NFS modding.
 
