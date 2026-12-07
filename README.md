@@ -16,7 +16,7 @@ I develop projects based on ideas aimed at building skills, some of these involv
 ### Links
 
 - [**YouTube** page](https://www.youtube.com/@kevv4e/)
-- [**NFSMods** page](https://nfsmods.xyz/user/10005/)
+- [**NFSMods** page](https://nfsmods.xyz/user/10005)
 - [**NFSAddons** page](https://nfsaddons.com/forums/index.php?tab=addons&action=profile;u=29282/)
 
 ### Other handles
